@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+xgboost
+optuna
+ipykernel
+jupyter
+matplotlib
+seaborn
